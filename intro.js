@@ -1,0 +1,1 @@
+console.log("name : Zubair Zubair O. age; 18 yrs favourite programming language ; python")
